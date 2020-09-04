@@ -1,0 +1,1 @@
+QuizPlatform is a system designed to provide solutions to online taker.
