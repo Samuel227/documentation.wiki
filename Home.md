@@ -1,12 +1,12 @@
-# Welcome to QuizScape.
+# Welcome to QuizPlatform.
 
 ## Table of Content
 
-Introduction### 
+### Introduction### 
 
-### What is QuizScape
+### What is QuizPlatform
 
-### Architecture of QuizScape
+### Architecture of QuizPlatform
 
 
 
